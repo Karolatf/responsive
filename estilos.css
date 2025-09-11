@@ -1,0 +1,32 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    color: #fff;
+}
+.contenedor{
+    max-width: 1400px;
+    min-width: 700px;
+    margin: 0 auto;
+    background-color: rgb(148, 16, 16);
+}
+.box{
+    display: inline-block;
+    width: 698px;
+    height: 400px;
+    background-color: lightsteelblue;
+    padding: 20px;
+    font-size: 2rem;
+}
+@media screen and (max-width: 1400px){
+    .box{
+        width: 498px;
+    }
+}
+/* @media (min-width: 768px){
+    .box{
+        width: 498px
+    }
+} */
